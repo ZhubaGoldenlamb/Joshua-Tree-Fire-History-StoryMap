@@ -1,49 +1,44 @@
 # Joshua Tree Wildfire StoryMap
 
-This project is an **ArcGIS StoryMap** designed to communicate wildfire history and vegetation context in Joshua Tree National Park through interactive maps and narrative text. The StoryMap emphasizes **temporal fire patterns**, **vegetation community context**, and the role of invasive annual grasses in fire spread.
+Explore wildfire history and vegetation patterns in **Joshua Tree National Park** through interactive maps and spatial storytelling.
+
+[![Open Interactive StoryMap](https://img.shields.io/badge/Open%20Interactive%20StoryMap-0079C1?style=for-the-badge&logo=arcgis&logoColor=white)](https://arcg.is/1LC1Ou)
+
+*The button opens the live ArcGIS StoryMap—not another GitHub repository.*
 
 ---
 
-## Overview
+## Explore the Interactive Maps
 
-The StoryMap visualizes wildfire burn scar polygons moving through time across Joshua Tree National Park, overlaid on vegetation community data. By animating fire perimeters and placing them in ecological context, the application highlights that **Cheatgrass-dominated habitats account for a large proportion of burned areas**.
+The StoryMap combines wildfire perimeter data, vegetation communities, and narrative text to help visitors explore:
 
-The narrative component links fire occurrence with **prior wet years**, reinforcing the grass–fire cycle observed in desert ecosystems.
+- **When and where fires occurred** across the park.
+- **How fire perimeters overlap vegetation communities**, including areas dominated by invasive annual grasses.
+- **How prior wet years may contribute to fuel growth**, providing context for the desert grass–fire cycle.
 
----
+Use the time-enabled map to explore fire history and compare burned areas with the underlying vegetation.
 
-## Interactive Web Map
+## Project Focus
 
-At the core of the StoryMap is an interactive web map that:
-- Displays wildfire perimeters by year
-- Shows vegetation community types beneath burn scars
-- Allows users to visually compare fire occurrence across time and space
+This project emphasizes **Web GIS design and clear communication**: bringing spatial datasets together in an interactive format that readers can explore without GIS software.
 
-This map supports exploration of **when and where fires occurred**, and how those patterns relate to vegetation distribution.
+The maps provide ecological context and illustrate spatial patterns; they do not establish that a particular vegetation type or weather pattern caused an individual fire.
 
----
-
-## View the StoryMap
-
-🔗 **Live ArcGIS StoryMap:**  
-([Link to StoryMap](https://arcg.is/1LC1Ou))
-
----
-
-## Relationship to Quantitative Analysis
-
-Insights gained while visualizing burn scars over vegetation communities helped motivate and contextualize the development of the following project:
-
-🔗 **Developed Fire Risk Model for Joshua Tree National Park**  
-([Link to Risk Model GitHub repo](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park))
-
-While the NDVI project focuses on **quantitative raster analysis**, this StoryMap focuses on **Web GIS design and spatial storytelling**, demonstrating how analytical results can be translated into interactive applications.
-
----
-
-## Tools & Platform
+## Tools & Data
 
 - ArcGIS StoryMaps
-- ArcGIS Online Web Maps
-- Fire perimeter datasets
+- ArcGIS Online web maps
+- Wildfire perimeter datasets
 - Vegetation community data
+
+---
+
+## Related Analysis — Optional
+
+A separate project uses **Sentinel-2 imagery and NDVI** to examine vegetation conditions and wildfire-related change.
+
+[View the separate Fire Risk Analysis repository →](https://github.com/ZhubaGoldenlamb/Developed-Fire-Risk-Model-for-Joshua-Tree-National-Park)
+
+---
+
+[← Return to my main GitHub portfolio](https://github.com/ZhubaGoldenlamb)
